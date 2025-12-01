@@ -1,0 +1,13 @@
+{
+    "emri": "Real Madrid",
+    "vitithemelimit": 1890,
+    "lojtaret": {
+        "Ekipi A": 11,
+        "Ekipi B": 28
+    },
+    "kupat": {
+        "Laliga": 36,
+        "World Cup": 5,
+        "ChampionsLeague": 16
+    }
+}
